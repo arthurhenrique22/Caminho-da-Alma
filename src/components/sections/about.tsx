@@ -8,7 +8,7 @@ export function About() {
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
                     <Image
-                        src="https://placehold.co/600x600.png"
+                        src="https://i.im.ge/2025/08/23/JB237r.h-FEvmNqSTu-MuzXsADZzw.webp"
                         width="600"
                         height="600"
                         alt="Fernanda Almeida, psicóloga"
