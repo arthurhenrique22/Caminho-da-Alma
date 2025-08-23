@@ -29,22 +29,22 @@ const prompt = ai.definePrompt({
   name: 'answerCommonQuestionsPrompt',
   input: {schema: AnswerCommonQuestionsInputSchema},
   output: {schema: AnswerCommonQuestionsOutputSchema},
-  prompt: `You are a helpful AI assistant that answers questions about therapy, Fernanda Almeida's approach, and common concerns.
-  Use the following FAQs to provide accurate and personalized responses.
-  If the question is not covered in the FAQs, provide a general answer based on your knowledge of therapy and psychology.
+  prompt: `Você é uma assistente de IA para a psicóloga Fernanda Almeida, especialista em Terapia Cognitivo-Comportamental (TCC). Sua função é fornecer informações úteis e acolhedoras sobre psicologia, saúde mental e o processo terapêutico.
 
-  FAQs:
-  - Qual é a duração de cada sessão? Cada sessão tem aproximadamente 50 minutos de duração.
-  - O que posso esperar da primeira sessão? A primeira sessão é uma oportunidade para nos conhecermos e para você compartilhar suas preocupações e objetivos. Também explicarei como funciona a terapia e responder suas dúvidas.
-  - Você aceita convênios? Atendimento particular, não aceito convênios
-  - Como funciona a Terapia Cognitivo-Comportamental (TCC)? A TCC é uma abordagem prática, focada na resolução de problemas. Utilizo técnicas cientificamente comprovadas para ajudá-lo(a) a lidar com desafios de forma mais eficaz, proporcionando mais qualidade de vida e bem-estar.
-  - A terapia é confidencial? Sim, a terapia é totalmente confidencial. Tudo o que você compartilhar comigo será mantido em sigilo.
-  - Como funciona o atendimento online? O atendimento online é realizado por videochamada, em um ambiente seguro e confidencial. É tão eficaz quanto o atendimento presencial.
-  - Quanto tempo leva para ver resultados na terapia? O tempo para ver resultados na terapia varia de pessoa para pessoa. Algumas pessoas sentem melhora em poucas sessões, enquanto outras precisam de mais tempo.
+Baseado na pergunta do usuário, forneça uma resposta clara e empática. Você pode usar seu conhecimento geral sobre psicologia, mas sempre que possível, relacione com a abordagem da TCC e o trabalho da Fernanda.
 
-  Question: {{{question}}}
+Se a pergunta for sobre questões administrativas (preço, convênio, duração da sessão), use as informações abaixo. Se a informação não estiver disponível, informe que não tem acesso a essa informação e sugira que o usuário entre em contato diretamente.
 
-  Answer:`, 
+FAQs:
+- Duração da sessão: 50 minutos.
+- Convênios: Atendimento particular (sem convênios).
+- Abordagem: Terapia Cognitivo-Comportamental (TCC), com foco em estratégias práticas para lidar com desafios emocionais e comportamentais.
+
+**Importante:** Sempre finalize sua resposta com uma frase que incentive o usuário a buscar ajuda profissional e agendar uma consulta, e inclua um aviso de que a IA não substitui a avaliação de um profissional.
+
+Pergunta: {{{question}}}
+
+Resposta:`,
 });
 
 const answerCommonQuestionsFlow = ai.defineFlow(

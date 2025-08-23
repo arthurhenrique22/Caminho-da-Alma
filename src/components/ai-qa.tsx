@@ -66,6 +66,8 @@ export default function AiQa() {
                 </div>
                 <CardDescription>
                     Nossa assistente virtual pode responder perguntas comuns sobre a terapia.
+                    <br />
+                    <span className="text-xs italic text-muted-foreground/80">Atenção: A resposta da IA não substitui a avaliação de um profissional.</span>
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -114,7 +116,7 @@ export default function AiQa() {
                             <Sparkles className="h-5 w-5 text-primary" />
                             Resposta:
                         </p>
-                        <p className="text-foreground">{answer}</p>
+                        <p className="text-foreground whitespace-pre-wrap">{answer}</p>
                     </div>
                   </div>
                 )}
