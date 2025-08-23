@@ -1,33 +1,40 @@
 import Image from "next/image";
 import { Button } from "../ui/button";
 import Link from "next/link";
+import { BrainCircuit } from 'lucide-react';
 
 export function TccInfo() {
     return (
-        <section className="w-full py-12 md:py-24 lg:py-32">
+        <section id="tcc" className="w-full py-12 md:py-24 lg:py-32">
             <div className="container px-4 md:px-6">
-                <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-12">
-                     <Image
-                        src="https://placehold.co/600x400.png"
-                        width="600"
-                        height="400"
-                        alt="Ambiente de terapia"
-                        data-ai-hint="therapy office"
-                        className="mx-auto overflow-hidden rounded-xl object-cover sm:w-full"
-                    />
-                    <div className="flex flex-col justify-center space-y-4">
-                        <div className="space-y-2">
-                            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Abordagem</div>
-                            <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-5xl">Sobre a Terapia Cognitivo-Comportamental (TCC)</h2>
-                            <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                                A TCC é uma abordagem prática, focada na resolução de problemas. Utilizo técnicas cientificamente comprovadas para ajudá-lo(a) a lidar com desafios de forma mais eficaz, proporcionando mais qualidade de vida e bem-estar.
+                <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+                     <div className="relative group">
+                        <div className="absolute -inset-2 bg-gradient-to-br from-primary/50 to-accent/50 rounded-2xl blur-lg opacity-50 group-hover:opacity-75 transition duration-1000 animate-tilt"></div>
+                        <Image
+                            src="https://placehold.co/600x400.png"
+                            width="600"
+                            height="400"
+                            alt="Diagrama ilustrando a TCC"
+                            data-ai-hint="therapy diagram"
+                            className="mx-auto overflow-hidden rounded-2xl object-cover sm:w-full shadow-xl relative"
+                        />
+                    </div>
+                    <div className="flex flex-col justify-center space-y-6">
+                        <div className="space-y-4">
+                            <div className="inline-block rounded-lg bg-primary/10 text-primary px-3 py-1 text-sm font-medium flex items-center gap-2">
+                                <BrainCircuit className="h-4 w-4" />
+                                Abordagem
+                            </div>
+                            <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl md:text-5xl">O poder da Terapia Cognitivo-Comportamental</h2>
+                            <p className="max-w-[600px] text-muted-foreground text-lg leading-relaxed">
+                                A TCC é uma abordagem terapêutica focada em resultados práticos e baseada em evidências científicas. Ela nos ajuda a entender como nossos pensamentos influenciam nossas emoções e comportamentos.
                             </p>
-                             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                                Atendo casos simples e complexos, com um foco claro na promoção de uma vida mais saudável e equilibrada.
+                             <p className="max-w-[600px] text-muted-foreground text-lg leading-relaxed">
+                                 Juntas, identificaremos padrões de pensamento disfuncionais e desenvolveremos estratégias para modificá-los, resultando em mais qualidade de vida, bem-estar e resiliência para lidar com os desafios.
                             </p>
                         </div>
-                         <Button asChild size="lg" className="w-fit bg-accent text-accent-foreground hover:bg-accent/90">
-                           <Link href="#agendar">Agendar Consulta</Link>
+                         <Button asChild size="lg" className="w-fit rounded-full text-base py-6 px-8 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                           <Link href="#faq">Saber mais sobre a TCC</Link>
                         </Button>
                     </div>
                 </div>

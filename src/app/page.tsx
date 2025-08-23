@@ -8,6 +8,7 @@ import { Hero } from '@/components/sections/hero';
 import { Support } from '@/components/sections/support';
 import { TccInfo } from '@/components/sections/tcc-info';
 import { TreatmentAreas } from '@/components/sections/treatment-areas';
+import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
   return (
@@ -16,10 +17,15 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
+        <Separator />
         <Support />
+        <Separator />
         <TreatmentAreas />
+        <Separator />
         <TccInfo />
+        <Separator />
         <AboutDetailed />
+        <Separator />
         <Faq />
         <AiQa />
       </main>

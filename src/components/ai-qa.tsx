@@ -46,26 +46,26 @@ export default function AiQa() {
   }
 
   return (
-    <section id="agendar" className="w-full py-12 md:py-24 lg:py-32 bg-muted/50">
+    <section id="agendar" className="w-full py-12 md:py-24 lg:py-32 bg-background">
       <div className="container px-4 md:px-6">
-        <div className="grid gap-10 lg:grid-cols-2">
-            <div className="space-y-4">
-                <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl md:text-5xl">Pronto para começar?</h2>
+        <div className="grid gap-12 lg:grid-cols-2 lg:gap-24">
+            <div className="flex flex-col justify-center space-y-6">
+                <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl md:text-5xl">Pronta para florescer?</h2>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                    Agende sua consulta para dar o primeiro passo em sua jornada de autoconhecimento e bem-estar. Se tiver alguma dúvida, pode perguntar para nossa assistente virtual.
+                    Sua jornada de autoconhecimento e bem-estar começa com um simples passo. Agende sua consulta e vamos juntas trilhar este caminho de transformação.
                 </p>
-                <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+                <Button asChild size="lg" className="w-fit text-lg py-6 px-8 rounded-full shadow-lg hover:shadow-xl transition-shadow duration-300">
                     <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">Agendar via WhatsApp</a>
                 </Button>
             </div>
-            <Card className="w-full max-w-lg mx-auto">
-              <CardHeader>
-                <div className="flex items-center gap-3">
+            <Card className="w-full max-w-lg mx-auto shadow-lg rounded-2xl">
+              <CardHeader className="text-center">
+                <div className="mx-auto bg-primary/10 rounded-full p-3 w-fit mb-4">
                   <MessageCircleQuestion className="h-8 w-8 text-primary" />
-                  <CardTitle className="font-headline text-2xl">Tire suas dúvidas</CardTitle>
                 </div>
-                <CardDescription>
-                    Nossa assistente virtual pode responder perguntas comuns sobre a terapia.
+                <CardTitle className="font-headline text-2xl">Ainda tem dúvidas?</CardTitle>
+                <CardDescription className="text-base">
+                    Nossa assistente de IA está aqui para ajudar a responder questões sobre terapia.
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -76,19 +76,19 @@ export default function AiQa() {
                       name="question"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Sua Pergunta</FormLabel>
+                          <FormLabel className="sr-only">Sua Pergunta</FormLabel>
                           <FormControl>
-                            <Textarea placeholder="Como a terapia pode me ajudar com a ansiedade?" {...field} />
+                            <Textarea rows={4} className="rounded-xl" placeholder="Ex: Como a TCC pode me ajudar com a ansiedade?" {...field} />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
                       )}
                     />
-                    <Button type="submit" disabled={isLoading} className="w-full">
+                    <Button type="submit" disabled={isLoading} className="w-full rounded-full text-base py-5">
                       {isLoading ? (
                         <>
                           <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                          Perguntando...
+                          Buscando resposta...
                         </>
                       ) : "Enviar Pergunta"}
                     </Button>
@@ -96,15 +96,15 @@ export default function AiQa() {
                 </Form>
 
                 {isLoading && !answer && (
-                    <div className="mt-6 p-4 border rounded-lg bg-background flex flex-col items-center justify-center text-center">
+                    <div className="mt-6 p-6 border rounded-xl bg-muted/50 flex flex-col items-center justify-center text-center">
                         <Loader2 className="h-8 w-8 animate-spin text-primary mb-4" />
-                        <p className="text-muted-foreground font-medium">Buscando a melhor resposta...</p>
+                        <p className="text-muted-foreground font-medium">Analisando sua pergunta...</p>
                         <p className="text-sm text-muted-foreground mt-2 italic">&quot;{question}&quot;</p>
                     </div>
                 )}
                 
                 {answer && (
-                  <div className="mt-6 p-4 border rounded-lg bg-background space-y-4">
+                  <div className="mt-6 p-6 border rounded-xl bg-muted/50 space-y-6">
                     <div className="space-y-2">
                         <p className="font-bold text-muted-foreground">Sua pergunta:</p>
                         <p className="text-foreground italic">&quot;{question}&quot;</p>
@@ -112,9 +112,9 @@ export default function AiQa() {
                     <div className="space-y-2">
                         <p className="font-bold text-muted-foreground flex items-center gap-2">
                             <Sparkles className="h-5 w-5 text-primary" />
-                            Resposta:
+                            Resposta da Assistente Virtual:
                         </p>
-                        <p className="text-foreground whitespace-pre-wrap">{answer}</p>
+                        <p className="text-foreground whitespace-pre-wrap leading-relaxed">{answer}</p>
                     </div>
                   </div>
                 )}
