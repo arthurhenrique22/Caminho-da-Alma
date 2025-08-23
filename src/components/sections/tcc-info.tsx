@@ -16,14 +16,7 @@ export function TccInfo() {
         <section id="tcc" className="w-full py-12 md:py-24 lg:py-32 bg-background">
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-                     <Image
-                        src="https://placehold.co/600x600.png"
-                        width="600"
-                        height="600"
-                        alt="Ilustração sobre pensamentos e emoções"
-                        data-ai-hint="brain illustration thoughts"
-                        className="mx-auto overflow-hidden rounded-lg object-cover w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg"
-                    />
+                     <a href="https://im.ge/i/nova.JBd4hX"><img src="https://i.im.ge/2025/08/23/JBd4hX.nova.webp" alt="nova" className="mx-auto overflow-hidden rounded-lg object-cover w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg" /></a>
                     <div className="flex flex-col justify-center space-y-6 text-center lg:text-left items-center lg:items-start">
                         <div className="space-y-4">
                             <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium flex items-center gap-2">
