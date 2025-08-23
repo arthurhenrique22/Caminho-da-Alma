@@ -8,27 +8,29 @@ export function About() {
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
                     <Image
-                        src="https://ideogram.ai/assets/image/lossless/response/h_FEvmNqSTu-MuzXsADZzw"
+                        src="https://placehold.co/600x600.png"
                         width="600"
-                        height="700"
-                        alt="Psicóloga Fernanda Almeida"
-                        data-ai-hint="professional psychologist portrait"
-                        className="mx-auto overflow-hidden rounded-lg object-cover object-center w-full max-w-sm sm:max-w-md md:max-w-lg lg:order-last shadow-lg"
+                        height="600"
+                        alt="Fernanda Almeida, psicóloga"
+                        data-ai-hint="professional woman"
+                        className="mx-auto overflow-hidden rounded-lg object-cover w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg"
                     />
-                    <div className="flex flex-col justify-center space-y-6 text-center lg:text-left items-center lg:items-start">
-                        <div className="space-y-4">
-                            <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium">Boas-vindas</div>
-                            <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">Meu nome é Fernanda Almeida, sou psicóloga.</h2>
-                            <p className="max-w-[600px] text-muted-foreground md:text-lg leading-relaxed">
+                    <div className="flex flex-col justify-center space-y-6">
+                        <div className="space-y-4 text-center lg:text-left">
+                            <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium">Sobre Mim</div>
+                            <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl md:text-5xl">Meu nome é Fernanda Almeida, sou psicóloga.</h2>
+                            <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mx-auto lg:mx-0">
                                 Minha missão é oferecer um espaço seguro e acolhedor, onde você possa explorar suas emoções e desafios com confiança. Utilizando a Terapia Cognitivo-Comportamental (TCC), trabalho em colaboração com você para desenvolver ferramentas práticas que promovam mudanças positivas e duradouras.
                             </p>
-                            <p className="max-w-[600px] text-muted-foreground md:text-lg leading-relaxed">
+                             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mx-auto lg:mx-0">
                                 Acredito no poder do autoconhecimento como caminho para construir uma vida mais equilibrada e significativa. Vamos juntas nessa jornada?
                             </p>
                         </div>
-                         <Button asChild size="lg" className="w-fit">
-                           <Link href="#cta">Quero iniciar minha terapia</Link>
-                        </Button>
+                        <div className="flex justify-center lg:justify-start">
+                            <Button asChild size="lg">
+                                <Link href="#cta">Quero iniciar minha terapia</Link>
+                            </Button>
+                        </div>
                     </div>
                 </div>
             </div>
