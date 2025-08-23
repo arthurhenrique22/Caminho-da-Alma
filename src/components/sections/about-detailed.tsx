@@ -37,14 +37,7 @@ export function AboutDetailed() {
                         </Button>
                     </div>
                     <div className="relative group">
-                        <Image
-                            src="https://placehold.co/600x700.png"
-                            width="600"
-                            height="700"
-                            alt="Fernanda Almeida em ambiente de consultório"
-                            data-ai-hint="professional woman smiling"
-                            className="mx-auto overflow-hidden rounded-lg object-cover object-center w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg"
-                        />
+                        <a href="https://im.ge/i/psico2.JBdPU1"><img src="https://i.im.ge/2025/08/23/JBdPU1.psico2.jpeg" alt="psico2" className="mx-auto overflow-hidden rounded-lg object-cover object-center w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg" /></a>
                     </div>
                 </div>
             </div>
