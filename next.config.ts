@@ -21,7 +21,13 @@ const nextConfig: NextConfig = {
         hostname: 'ideogram.ai',
         port: '',
         pathname: '/**',
-      }
+      },
+      {
+        protocol: 'https',
+        hostname: 'storage.googleapis.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };
