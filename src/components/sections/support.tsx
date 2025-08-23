@@ -23,10 +23,10 @@ export function Support() {
                         </p>
                     </div>
                 </div>
-                <div className="mx-auto grid max-w-5xl gap-6 pt-12 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="mx-auto grid max-w-5xl gap-6 pt-12 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 text-left">
                     {supportPoints.map((point, index) => (
                          <div key={index} className="flex items-start gap-4">
-                            <div className="bg-primary text-primary-foreground rounded-full p-1 mt-1">
+                            <div className="bg-primary text-primary-foreground rounded-full p-1 mt-1 flex-shrink-0">
                                 <Check className="h-4 w-4" />
                             </div>
                             <p className="text-muted-foreground text-base flex-1">

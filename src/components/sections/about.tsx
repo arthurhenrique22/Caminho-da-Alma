@@ -6,16 +6,16 @@ export function About() {
     return (
         <section id="sobre" className="w-full py-12 md:py-24 lg:py-32 bg-muted/30">
             <div className="container px-4 md:px-6">
-                <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24">
+                <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
                     <Image
                         src="https://placehold.co/600x700.png"
                         width="600"
                         height="700"
                         alt="Psicóloga Fernanda Almeida"
                         data-ai-hint="professional psychologist portrait"
-                        className="mx-auto overflow-hidden rounded-lg object-cover object-center sm:w-full lg:order-last shadow-lg"
+                        className="mx-auto overflow-hidden rounded-lg object-cover object-center w-full max-w-sm sm:max-w-md md:max-w-lg lg:order-last shadow-lg"
                     />
-                    <div className="flex flex-col justify-center space-y-6">
+                    <div className="flex flex-col justify-center space-y-6 text-center lg:text-left items-center lg:items-start">
                         <div className="space-y-4">
                             <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium">Boas-vindas</div>
                             <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">Meu nome é Fernanda Almeida, sou psicóloga.</h2>

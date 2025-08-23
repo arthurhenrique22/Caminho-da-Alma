@@ -4,7 +4,7 @@ import { ArrowDown } from 'lucide-react';
 
 export function Hero() {
   return (
-    <section className="w-full py-24 md:py-32 lg:py-48 bg-gradient-to-br from-background via-muted/50 to-background">
+    <section className="w-full py-20 md:py-32 lg:py-40 bg-gradient-to-br from-background via-muted/50 to-background">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center space-y-8 text-center">
           <div className="space-y-6">
@@ -15,13 +15,13 @@ export function Hero() {
               Psicóloga especialista em Terapia Cognitivo-Comportamental. Encontre um espaço seguro para seu autoconhecimento e desenvolvimento emocional.
             </p>
           </div>
-          <div className="flex flex-col sm:flex-row items-center gap-4">
-            <Button asChild size="lg" className="text-lg py-7 px-8">
+          <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+            <Button asChild size="lg" className="text-lg py-7 px-8 w-full sm:w-auto">
               <Link href="#cta">
                 Agende sua Consulta
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="text-lg py-7 px-8">
+            <Button asChild size="lg" variant="outline" className="text-lg py-7 px-8 w-full sm:w-auto">
               <Link href="#sobre">
                 Conheça meu trabalho
                 <ArrowDown className="ml-2 h-5 w-5" />

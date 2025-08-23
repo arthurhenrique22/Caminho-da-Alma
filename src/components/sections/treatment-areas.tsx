@@ -68,12 +68,12 @@ export function TreatmentAreas() {
                     {areas.map((area) => {
                         const Icon = area.icon;
                         return (
-                            <Card key={area.title} className="flex flex-col text-left p-6 rounded-lg border shadow-sm transition-all hover:shadow-md hover:-translate-y-1">
+                            <Card key={area.title} className="flex flex-col text-left p-4 sm:p-6 rounded-lg border shadow-sm transition-all hover:shadow-md hover:-translate-y-1">
                                 <CardHeader className="p-0 flex-row items-center gap-4">
                                     <div className="bg-primary/10 rounded-lg p-3">
-                                       <Icon className="h-7 w-7 text-primary" />
+                                       <Icon className="h-6 w-6 sm:h-7 sm:w-7 text-primary" />
                                     </div>
-                                    <CardTitle className="text-xl font-bold font-headline">{area.title}</CardTitle>
+                                    <CardTitle className="text-lg sm:text-xl font-bold font-headline">{area.title}</CardTitle>
                                 </CardHeader>
                                 <CardContent className="p-0 mt-4">
                                     <CardDescription className="text-base text-muted-foreground leading-relaxed">{area.description}</CardDescription>
