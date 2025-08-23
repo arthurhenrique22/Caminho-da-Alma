@@ -8,7 +8,7 @@ export function About() {
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
                     <Image
-                        src="https://storage.googleapis.com/aif-stg-fbuilder-pro-39a1111a/projects/prd-ide-32759902/files/54659f88-4395-46aa-a973-e3fd8fc0a2ba_1.png"
+                        src="https://ideogram.ai/assets/image/lossless/response/h_FEvmNqSTu-MuzXsADZzw"
                         width="600"
                         height="600"
                         alt="Fernanda Almeida, psicóloga"
