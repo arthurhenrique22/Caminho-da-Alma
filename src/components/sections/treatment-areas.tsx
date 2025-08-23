@@ -1,5 +1,5 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Annoyed, BookOpen, BrainCircuit, HeartCrack, HeartPulse, ShieldAlert, Sparkles, Users } from "lucide-react";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Zap, ShieldOff, Smile, Users, HeartCrack, Brain, LifeBuoy, Star } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 type TreatmentArea = {
@@ -10,73 +10,73 @@ type TreatmentArea = {
 
 const areas: TreatmentArea[] = [
     {
-        icon: HeartPulse,
+        icon: Zap,
         title: "Ansiedade",
-        description: "Aprenda a gerenciar a preocupação excessiva e os sintomas físicos, encontrando mais calma e serenidade."
+        description: "Gerencie preocupações, medos e sintomas físicos para encontrar mais calma."
     },
     {
-        icon: Annoyed,
+        icon: ShieldOff,
         title: "Depressão",
-        description: "Encontre ferramentas para combater a tristeza persistente e redescobrir o prazer e a motivação na vida."
+        description: "Encontre caminhos para superar a tristeza e redescobrir o sentido na vida."
     },
     {
-        icon: Sparkles,
+        icon: Smile,
         title: "Autoestima",
-        description: "Fortaleça sua autoconfiança e amor-próprio, aprendendo a valorizar quem você é."
-    },
-    {
-        icon: BookOpen,
-        title: "Autoconhecimento",
-        description: "Explore suas emoções e padrões para tomar decisões mais conscientes e alinhadas com seus valores."
-    },
-    {
-        icon: HeartCrack,
-        title: "Luto",
-        description: "Receba apoio para atravessar a dor da perda, ressignificar memórias e encontrar um novo caminho."
-    },
-    {
-        icon: ShieldAlert,
-        title: "Traumas",
-        description: "Um espaço seguro para processar experiências difíceis e curar feridas emocionais profundas."
+        description: "Fortaleça seu amor-próprio e desenvolva uma relação mais positiva consigo."
     },
     {
         icon: Users,
         title: "Relacionamentos",
-        description: "Melhore a comunicação, estabeleça limites saudáveis e construa relações mais fortes e significativas."
+        description: "Melhore sua comunicação e construa vínculos interpessoais mais saudáveis."
     },
     {
-        icon: BrainCircuit,
-        title: "Estresse",
-        description: "Desenvolva estratégias eficazes para lidar com a pressão e o esgotamento do dia a dia."
+        icon: HeartCrack,
+        title: "Fases de Luto",
+        description: "Apoio para processar perdas e ressignificar sua jornada após momentos difíceis."
+    },
+    {
+        icon: Brain,
+        title: "Estresse e Burnout",
+        description: "Desenvolva estratégias para lidar com a pressão e o esgotamento profissional."
+    },
+    {
+        icon: LifeBuoy,
+        title: "Traumas",
+        description: "Processamento de eventos difíceis em um ambiente seguro e acolhedor."
+    },
+    {
+        icon: Star,
+        title: "Autoconhecimento",
+        description: "Aprofunde a compreensão sobre si para uma vida mais autêntica e realizada."
     },
 ];
 
 export function TreatmentAreas() {
     return (
-        <section id="areas" className="w-full py-12 md:py-24 lg:py-32">
+        <section id="areas" className="w-full py-12 md:py-24 lg:py-32 bg-background">
             <div className="container px-4 md:px-6">
                 <div className="flex flex-col items-center justify-center space-y-4 text-center">
                     <div className="space-y-4">
-                        <div className="inline-block rounded-lg bg-primary/10 text-primary px-3 py-1 text-sm font-medium">Como posso ajudar?</div>
-                        <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl md:text-5xl">Áreas de Atendimento</h2>
+                        <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium">Como Posso Ajudar</div>
+                        <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">Áreas de Atendimento</h2>
                         <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                            Ofereço atendimento online para jovens, adultos e idosos, com foco em diversas áreas para promover sua saúde mental e bem-estar.
+                            Atendo jovens e adultos em diversas questões, sempre com uma abordagem ética, empática e focada nas suas necessidades individuais.
                         </p>
                     </div>
                 </div>
-                <div className="mx-auto grid max-w-5xl gap-6 pt-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-8">
+                <div className="mx-auto grid max-w-5xl gap-6 pt-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
                     {areas.map((area) => {
                         const Icon = area.icon;
                         return (
-                            <Card key={area.title} className="flex flex-col items-center text-center p-6 rounded-2xl shadow-sm hover:shadow-lg transition-shadow duration-300">
-                                <CardHeader className="p-0">
-                                    <div className="bg-primary/10 rounded-full p-4 mb-4 inline-block transform group-hover:scale-110 transition-transform duration-300">
-                                       <Icon className="h-9 w-9 text-primary" />
+                            <Card key={area.title} className="flex flex-col text-left p-6 rounded-lg border shadow-sm transition-all hover:shadow-md hover:-translate-y-1">
+                                <CardHeader className="p-0 flex-row items-center gap-4">
+                                    <div className="bg-primary/10 rounded-lg p-3">
+                                       <Icon className="h-7 w-7 text-primary" />
                                     </div>
                                     <CardTitle className="text-xl font-bold font-headline">{area.title}</CardTitle>
                                 </CardHeader>
-                                <CardContent className="p-0 mt-3">
-                                    <p className="text-sm text-muted-foreground leading-relaxed">{area.description}</p>
+                                <CardContent className="p-0 mt-4">
+                                    <CardDescription className="text-base text-muted-foreground leading-relaxed">{area.description}</CardDescription>
                                 </CardContent>
                             </Card>
                         );

@@ -1,30 +1,35 @@
-import { CheckCircle2 } from 'lucide-react';
+import { Check } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
 
 const supportPoints = [
-    "Compreender e transformar pensamentos e comportamentos que geram sofrimento.",
-    "Promover o autoconhecimento e fortalecer uma autoestima saudável.",
-    "Aprimorar suas habilidades de comunicação e a qualidade dos seus relacionamentos.",
-    "Desenvolver estratégias práticas para lidar com os desafios do dia a dia de forma resiliente."
+    "Compreender e modificar pensamentos e comportamentos que causam sofrimento.",
+    "Desenvolver autoestima e autoconfiança para uma vida mais plena.",
+    "Aprender a manejar o estresse e a ansiedade no dia a dia.",
+    "Melhorar a qualidade dos seus relacionamentos interpessoais.",
+    "Encontrar novas formas de lidar com as adversidades e desafios da vida.",
+    "Promover o autoconhecimento como ferramenta de transformação pessoal."
 ];
 
 export function Support() {
     return (
-        <section className="w-full py-12 md:py-24 lg:py-32 bg-muted/50">
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-muted/30">
             <div className="container px-4 md:px-6">
                 <div className="flex flex-col items-center justify-center space-y-4 text-center">
                     <div className="space-y-4">
-                        <div className="inline-block rounded-lg bg-primary/10 text-primary px-3 py-1 text-sm font-medium">Meu Apoio</div>
-                        <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl md:text-5xl">Como a terapia pode te ajudar?</h2>
+                        <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium">Meu Apoio</div>
+                        <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">Como a terapia pode transformar sua vida</h2>
                         <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                            A terapia é um espaço seguro e sem julgamentos, onde você pode ser quem realmente é. Juntas, podemos trabalhar para:
+                            A terapia é um investimento em você. É um processo colaborativo onde, juntas, podemos trabalhar para:
                         </p>
                     </div>
                 </div>
-                <div className="mx-auto grid max-w-5xl items-start gap-x-12 gap-y-10 pt-12 sm:grid-cols-2">
+                <div className="mx-auto grid max-w-5xl gap-6 pt-12 sm:grid-cols-2 lg:grid-cols-3">
                     {supportPoints.map((point, index) => (
                          <div key={index} className="flex items-start gap-4">
-                            <CheckCircle2 className="mt-1 h-7 w-7 flex-shrink-0 text-primary" />
-                            <p className="text-muted-foreground text-lg">
+                            <div className="bg-primary text-primary-foreground rounded-full p-1 mt-1">
+                                <Check className="h-4 w-4" />
+                            </div>
+                            <p className="text-muted-foreground text-base flex-1">
                                 {point}
                             </p>
                         </div>

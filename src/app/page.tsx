@@ -1,4 +1,5 @@
 import AiQa from '@/components/ai-qa';
+import { Cta } from '@/components/cta';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { AboutDetailed } from '@/components/sections/about-detailed';
@@ -8,7 +9,6 @@ import { Hero } from '@/components/sections/hero';
 import { Support } from '@/components/sections/support';
 import { TccInfo } from '@/components/sections/tcc-info';
 import { TreatmentAreas } from '@/components/sections/treatment-areas';
-import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
   return (
@@ -17,17 +17,13 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
-        <Separator />
-        <Support />
-        <Separator />
         <TreatmentAreas />
-        <Separator />
         <TccInfo />
-        <Separator />
+        <Support />
         <AboutDetailed />
-        <Separator />
         <Faq />
         <AiQa />
+        <Cta />
       </main>
       <Footer />
     </div>
