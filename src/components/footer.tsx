@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { HeartHandshake, Bot } from "lucide-react";
+import { HeartHandshake } from "lucide-react";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -21,10 +21,6 @@ export function Footer() {
             Contato
           </Link>
         </nav>
-        <div className="flex items-center gap-2 text-sm text-muted-foreground">
-            <Bot className="h-4 w-4 flex-shrink-0" />
-            <p>Assistente virtual com tecnologia Genkit</p>
-          </div>
       </div>
     </footer>
   );
