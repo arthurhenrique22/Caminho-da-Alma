@@ -17,13 +17,7 @@ export function TccInfo() {
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
                      <div className="relative aspect-square">
-                        <Image 
-                            src="https://picsum.photos/600/600?blur=1" 
-                            alt="Ilustração sobre pensamentos e emoções"
-                            fill
-                            className="rounded-lg object-cover shadow-lg"
-                            data-ai-hint="brain illustration thoughts"
-                        />
+                        <a href="https://im.ge/i/nova.JBd4hX"><img src="https://i.im.ge/2025/08/23/JBd4hX.nova.webp" alt="nova" className="rounded-lg object-cover shadow-lg w-full h-full" /></a>
                     </div>
                     <div className="flex flex-col justify-center space-y-6">
                         <div className="space-y-4">

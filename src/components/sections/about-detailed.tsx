@@ -37,13 +37,7 @@ export function AboutDetailed() {
                         </Button>
                     </div>
                      <div className="relative aspect-square">
-                        <Image 
-                            src="https://picsum.photos/600/600?grayscale" 
-                            alt="Fernanda Almeida em ambiente de consultório" 
-                            fill
-                            className="rounded-lg object-cover shadow-lg"
-                            data-ai-hint="professional woman workspace"
-                        />
+                        <a href="https://im.ge/i/psico2.JBdPU1"><img src="https://i.im.ge/2025/08/23/JBdPU1.psico2.jpeg" alt="psico2" className="rounded-lg object-cover shadow-lg w-full h-full" /></a>
                     </div>
                 </div>
             </div>

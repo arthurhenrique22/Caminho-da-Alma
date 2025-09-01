@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "../ui/button";
 
@@ -7,14 +6,8 @@ export function About() {
         <section id="sobre" className="w-full py-12 md:py-24 lg:py-32 bg-background">
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-                    <div className="relative aspect-square">
-                        <Image 
-                            src="https://picsum.photos/600/600" 
-                            alt="Fernanda Almeida, psicóloga" 
-                            fill
-                            className="rounded-lg object-cover shadow-lg"
-                            data-ai-hint="professional woman smiling"
-                        />
+                    <div>
+                        <a href="https://im.ge/i/mulherpsico.JBdqFF"><img src="https://i.im.ge/2025/08/23/JBdqFF.mulherpsico.webp" alt="mulherpsico" className="rounded-lg object-cover shadow-lg"/></a>
                     </div>
                     <div className="flex flex-col justify-center space-y-6">
                         <div className="space-y-4 text-center lg:text-left">
