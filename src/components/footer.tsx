@@ -1,18 +1,24 @@
 import Link from "next/link";
-import { HeartHandshake } from "lucide-react";
+import { Logo } from "./logo";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
   return (
-    <footer className="bg-background border-t">
-      <div className="container flex flex-col items-center justify-between gap-6 py-8 sm:flex-row sm:gap-4">
-        <div className="flex items-center gap-2 text-muted-foreground text-center sm:text-left">
-          <HeartHandshake className="h-5 w-5 text-primary flex-shrink-0" />
-          <p className="text-sm">&copy; {currentYear} Fernanda Almeida | Psicóloga</p>
+    <footer className="bg-muted/30 border-t">
+      <div className="container flex flex-col items-center justify-between gap-8 py-10 md:flex-row">
+        <div className="flex flex-col items-center gap-4 md:items-start">
+            <Logo />
+            <p className="text-sm text-muted-foreground">&copy; {currentYear} Fernanda Almeida | Psicóloga</p>
         </div>
-         <nav className="flex gap-4 sm:gap-6 flex-wrap justify-center">
-          <Link href="#header" className="text-sm text-muted-foreground hover:text-foreground transition-colors" prefetch={false}>
-            Início
+         <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-center md:text-right">
+          <Link href="#sobre" className="text-sm text-muted-foreground hover:text-foreground transition-colors" prefetch={false}>
+            Sobre Mim
+          </Link>
+           <Link href="#areas" className="text-sm text-muted-foreground hover:text-foreground transition-colors" prefetch={false}>
+            Atendimento
+          </Link>
+          <Link href="#depoimentos" className="text-sm text-muted-foreground hover:text-foreground transition-colors" prefetch={false}>
+            Depoimentos
           </Link>
           <Link href="#faq" className="text-sm text-muted-foreground hover:text-foreground transition-colors" prefetch={false}>
             Dúvidas

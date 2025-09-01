@@ -12,15 +12,11 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'placehold.co',
-        port: '',
-        pathname: '/**',
+        hostname: 'picsum.photos',
       },
       {
         protocol: 'https',
-        hostname: 'i.im.ge',
-        port: '',
-        pathname: '/**',
+        hostname: 'i.pravatar.cc',
       }
     ],
   },

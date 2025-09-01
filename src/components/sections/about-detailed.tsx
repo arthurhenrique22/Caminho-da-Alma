@@ -11,10 +11,10 @@ const certifications = [
 
 export function AboutDetailed() {
     return (
-        <section className="w-full py-12 md:py-24 lg:py-32 bg-background">
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-muted/30">
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-                    <div className="flex flex-col justify-center space-y-6 text-center lg:text-left items-center lg:items-start">
+                     <div className="flex flex-col justify-center space-y-6">
                         <div className="space-y-4">
                             <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium">Minha Formação</div>
                             <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">Qualificação e Compromisso</h2>
@@ -22,13 +22,13 @@ export function AboutDetailed() {
                                 Minha trajetória é marcada pela dedicação contínua aos estudos e pela busca de excelência no atendimento psicológico. Acredito que a atualização constante é fundamental para oferecer um suporte eficaz e alinhado às melhores práticas.
                             </p>
                         </div>
-                        <ul className="grid gap-4 text-left">
+                        <ul className="grid gap-4">
                             {certifications.map((cert, index) => (
                                 <li key={index} className="flex items-start gap-4">
                                     <div className="bg-primary/10 rounded-full p-2 flex-shrink-0">
                                         <cert.icon className="h-5 w-5 text-primary" />
                                     </div>
-                                    <span className="flex-1 pt-1 text-muted-foreground">{cert.text}</span>
+                                    <span className="flex-1 pt-0.5 text-muted-foreground">{cert.text}</span>
                                 </li>
                             ))}
                         </ul>
@@ -36,8 +36,14 @@ export function AboutDetailed() {
                            <Link href="#cta">Agende sua consulta</Link>
                         </Button>
                     </div>
-                    <div className="relative group">
-                        <a href="https://im.ge/i/psico2.JBdPU1"><img src="https://i.im.ge/2025/08/23/JBdPU1.psico2.jpeg" alt="psico2" className="mx-auto overflow-hidden rounded-lg object-cover object-center w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg" /></a>
+                     <div className="relative aspect-square">
+                        <Image 
+                            src="https://picsum.photos/600/600?grayscale" 
+                            alt="Fernanda Almeida em ambiente de consultório" 
+                            fill
+                            className="rounded-lg object-cover shadow-lg"
+                            data-ai-hint="professional woman workspace"
+                        />
                     </div>
                 </div>
             </div>

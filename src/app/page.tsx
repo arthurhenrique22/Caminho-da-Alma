@@ -8,6 +8,7 @@ import { Faq } from '@/components/sections/faq';
 import { Hero } from '@/components/sections/hero';
 import { Support } from '@/components/sections/support';
 import { TccInfo } from '@/components/sections/tcc-info';
+import { Testimonials } from '@/components/sections/testimonials';
 import { TreatmentAreas } from '@/components/sections/treatment-areas';
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
         <TccInfo />
         <Support />
         <AboutDetailed />
+        <Testimonials />
         <Faq />
         <AiQa />
         <Cta />

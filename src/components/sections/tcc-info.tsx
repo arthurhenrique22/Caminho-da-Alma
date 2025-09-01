@@ -12,12 +12,20 @@ const tccPillars = [
 
 
 export function TccInfo() {
-    return (
+    return(
         <section id="tcc" className="w-full py-12 md:py-24 lg:py-32 bg-background">
             <div className="container px-4 md:px-6">
                 <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-                     <a href="https://im.ge/i/nova.JBd4hX"><img src="https://i.im.ge/2025/08/23/JBd4hX.nova.webp" alt="nova" className="mx-auto overflow-hidden rounded-lg object-cover w-full max-w-sm sm:max-w-md md:max-w-lg shadow-lg" /></a>
-                    <div className="flex flex-col justify-center space-y-6 text-center lg:text-left items-center lg:items-start">
+                     <div className="relative aspect-square">
+                        <Image 
+                            src="https://picsum.photos/600/600?blur=1" 
+                            alt="Ilustração sobre pensamentos e emoções"
+                            fill
+                            className="rounded-lg object-cover shadow-lg"
+                            data-ai-hint="brain illustration thoughts"
+                        />
+                    </div>
+                    <div className="flex flex-col justify-center space-y-6">
                         <div className="space-y-4">
                             <div className="inline-block rounded-lg bg-secondary text-secondary-foreground px-3 py-1 text-sm font-medium flex items-center gap-2">
                                 <BrainCircuit className="h-4 w-4" />
@@ -27,7 +35,7 @@ export function TccInfo() {
                             <p className="text-muted-foreground md:text-lg leading-relaxed max-w-[600px]">
                                 A TCC é uma abordagem terapêutica estruturada e validada cientificamente. Ela parte do princípio de que nossos pensamentos, emoções e comportamentos estão conectados. O objetivo é identificar padrões disfuncionais e substituí-los por alternativas mais saudáveis e realistas.
                             </p>
-                             <ul className="grid gap-3 text-left">
+                             <ul className="grid gap-3">
                                 {tccPillars.map((pillar, index) => (
                                     <li key={index} className="flex items-start gap-3">
                                         <div className="bg-primary text-primary-foreground rounded-full p-1 mt-1 flex-shrink-0">

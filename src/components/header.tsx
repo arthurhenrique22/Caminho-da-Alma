@@ -8,6 +8,7 @@ const navLinks = [
   { href: "#sobre", label: "Sobre Mim" },
   { href: "#areas", label: "Áreas de Atendimento" },
   { href: "#tcc", label: "A TCC" },
+  { href: "#depoimentos", label: "Depoimentos" },
   { href: "#faq", label: "Dúvidas" },
 ];
 

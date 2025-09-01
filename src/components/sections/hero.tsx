@@ -4,7 +4,7 @@ import { ArrowDown } from 'lucide-react';
 
 export function Hero() {
   return (
-    <section className="w-full py-20 md:py-32 lg:py-40 bg-gradient-to-br from-background via-muted/50 to-background">
+    <section className="w-full py-24 md:py-32 lg:py-40 bg-gradient-to-br from-background via-secondary to-background">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center space-y-8 text-center">
           <div className="space-y-6">
@@ -21,7 +21,7 @@ export function Hero() {
                 Agende sua Consulta
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="text-lg py-7 px-8 w-full sm:w-auto">
+            <Button asChild size="lg" variant="outline" className="text-lg py-7 px-8 w-full sm:w-auto bg-background/50">
               <Link href="#sobre">
                 Conheça meu trabalho
                 <ArrowDown className="ml-2 h-5 w-5" />
